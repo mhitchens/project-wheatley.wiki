@@ -21,3 +21,13 @@ Another thing that becomes alarmingly daunting almost right away is just how man
 * The stage base has 360° pitch relative to the outer shell
 * The handles have independent swivel control
 * (dies)
+
+Perhaps, in order to manage complexity, it is more useful to identify how his motion is constrained.
+* The left and right halves of his outer shell do not move relative to one another, a requirement for his having handles
+* I'm sure there must be others
+
+The Model Viewer helps here as well, exposing some useful constraints, particularly, the animation skeleton and the bones that make up that skeleton.
+
+![image](https://github.com/mhitchens/project-wheatley/assets/1898713/0dd1e627-84a1-41c6-9192-ab9d13e4816d)
+
+Here we can see the bone weights for the `sphere_root` bone, the bone around which all other relative skeletal motion is based. This pulls back the curtain a bit on just how flexible this guy is, and what rules govern his animations.
