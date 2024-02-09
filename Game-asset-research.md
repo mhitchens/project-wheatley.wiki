@@ -12,3 +12,12 @@ Take this for example. Wheatley's "face" is mounted to it's base via a Stewart p
 **Wheatley's physical design will not be capable of this level of expression as depicted.**
 
 I despise being told something can't be done, but I also respect logic, so logically, either the design must be changed, or the level of expression must be altered. This is helpful since I believe that both are important and one can't just be thrown out to support the other, so in all things, the physical build will find useful compromises that balance both of these things. Also, since part of my plan for this build is to utilize the game's extremely awesome animation sequences, preserving as much of that expressiveness as possible is a key design goal.
+
+# Degrees of freedom
+Another thing that becomes alarmingly daunting almost right away is just how many different degrees of freedom Wheatley's components have to move. There is seemingly no unmoving or fixed element to his design around which to base a structure. 
+* The eye has pitch and yaw relative to the face
+* The face has, essentially, six degrees of freedom relative to the face stage
+* The face stage has 360° roll relative to the stage base
+* The stage base has 360° pitch relative to the outer shell
+* The handles have independent swivel control
+* (dies)
