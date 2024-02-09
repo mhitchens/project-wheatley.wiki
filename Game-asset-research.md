@@ -1,6 +1,6 @@
 Wheatley's game assets are probably the best look into how he was intended to be designed, and what he is required to be able to do.
 
-# Motion
+# Expression
 Examining Wheatley's scripted motions is done using the Portal 2 Model Viewer, most notably the Sequence tab. This allows us to load any scripted animation sequence and play it, slowing it down, scrubbing to a specific frame, and seeing the subtleties of Wheatley's movement.
 
 After doing this for long enough, a fundamental reality becomes apparent. Wheatley is, essentially, a cartoon character. His design is necessary for his expressiveness, which is arguably the most important part of his design. It must be held in mind that he is really the only on-screen actor for the majority of Portal 2, and so naturally in order to connect with the player he has to be as human as possible, despite being a basketball trashcan thing.
