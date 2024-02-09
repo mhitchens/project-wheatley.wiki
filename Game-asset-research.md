@@ -1,0 +1,14 @@
+Wheatley's game assets are probably the best look into how he was intended to be designed, and what he is required to be able to do.
+
+# Motion
+Examining Wheatley's scripted motions is done using the Portal 2 Model Viewer, most notably the Sequence tab. This allows us to load any scripted animation sequence and play it, slowing it down, scrubbing to a specific frame, and seeing the subtleties of Wheatley's movement.
+
+After doing this for long enough, a fundamental reality becomes apparent. Wheatley is, essentially, a cartoon character. His design is necessary for his expressiveness, which is arguably the most important part of his design. It must be held in mind that he is really the only on-screen actor for the majority of Portal 2, and so naturally in order to connect with the player he has to be as human as possible, despite being a basketball trashcan thing.
+
+![image](https://github.com/mhitchens/project-wheatley/assets/1898713/22d8f12c-f73b-42b9-8b80-77ab8315a42d)
+
+Take this for example. Wheatley's "face" is mounted to it's base via a Stewart platform, which is pretty cool, except that in order to move this way the pushrods would need to be several times longer than the cylinders, and they would have to travel through his inner case.
+
+**Wheatley's physical design will not be capable of this level of expression as depicted.**
+
+I despise being told something can't be done, but I also respect logic, so logically, either the design must be changed, or the level of expression must be altered. This is helpful since I believe that both are important and one can't just be thrown out to support the other, so in all things, the physical build will find useful compromises that balance both of these things. Also, since part of my plan for this build is to utilize the game's extremely awesome animation sequences, preserving as much of that expressiveness as possible is a key design goal.
