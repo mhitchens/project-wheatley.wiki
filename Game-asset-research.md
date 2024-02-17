@@ -33,8 +33,12 @@ The Model Viewer helps here as well, exposing some useful constraints, particula
 Here we can see the bone weights for the `sphere_root` bone, the bone around which all other relative skeletal motion is based. This pulls back the curtain a bit on just how flexible this guy is, and what rules govern his animations.
 
 # Scale
-While I haven't measured myself, it's been cited in other build videos and documents that Wheatley is roughly 860 mm in diameter in the game files, which is quite large, larger than I would have expected, and yet, I can't ignore the scale of the game objects sharing Wheatley's space, so I don't doubt that the game designers fully intended for him to be that large.
+While I haven't measured myself, it's been cited in other build videos and documents that Wheatley is roughly 860 mm in diameter in the game files, which is quite large, larger than I would have expected. There's a shot of Wheatley next to a toilet in one scene and he's almost as tall as the tank.
 
 ![image](https://github.com/mhitchens/project-wheatley/assets/1898713/4a45ee90-3504-467a-ae63-71fcf8cb3df5)
 
-Now I'll admit, I hadn't ever pictured him this big, which I guess makes sense given the perspective of the player relative to him and the absence of any humanoid characters to compare him to in the game, so it's this image that I *cling to* (YES I KNOW BE QUIET) for justification. He's big, and, well, that's going to complicate some things, but arguably make other things much easier.
+Now I'll admit, I hadn't ever pictured him this big, which I guess makes sense given the perspective of the player relative to him and the absence of any humanoid characters to compare him to in the game, so it's this image that I *cling to* (YES I KNOW BE QUIET) for justification. Using some guesses with Chell's hands as a reference, Wheatley's size seems to be much tinier than the 860 mm scale.
+
+**Wheatley has no canonical size, and there are many sources to draw on, most of which suggest he's around 330-400 mm.**
+
+We're going to try for 400 mm.
