@@ -1,10 +1,10 @@
-As all people should be aware, the voice of Wheatley belongs to the incomporable [Stephen Merchant](https://www.stephenmerchant.com/). His brilliant performance is part of what makes Wheatley a legend. Follow his career, you'll be glad you did.
+As all people should be aware, the voice of Wheatley belongs to the incomparable [Stephen Merchant](https://www.stephenmerchant.com/). His brilliant performance is part of what makes Wheatley a legend. Follow his career, you'll be glad you did.
 
 As much as I would enjoy calling up Stephen and suggesting he live inside a 13" plastic ball in my house, offering him ridiculous sums of money for the privilege, I think in order to bring his voice to our replica we'll need to take...alternative steps.
 
-There are a number of tools at our disposal that can replicate the speaking voice of another person, and since this is just a homespun product that I don't plan on selling or anything, I feel it's appropriate to utilize voice generation models.
+There are a number of tools at our disposal that can replicate the speaking voice of another person, and since this is just a homespun product that I don't plan on selling or anything, I feel it's appropriate to utilize voice generation models. That said, this is obviously new ground. Voice cloning is something that should only really be done with confidence if the consent of the cloned is obtained.
 
-Enter [coqui-ai TTS](https://github.com/coqui-ai/TTS). This will allow us to use Stephen's pre-recorded performance of Weatley's dialogue as an input to train a fit for purpose text-to-speech model that will, well, hopefully sound a bit like Mr. Merchant.
+Enter [coqui-ai TTS](https://github.com/coqui-ai/TTS). This will allow us to use Stephen's prerecorded performance of Weatley's dialogue as an input to train a fit for purpose text-to-speech model that will, well, hopefully sound a bit like Mr. Merchant.
 
 In order to obtain the audio for Wheatley's lines, we'll need a few things:
 - [x] A copy of [Portal 2](https://store.steampowered.com/app/620/Portal_2/) (honestly, you need this anyway so just go buy it)
