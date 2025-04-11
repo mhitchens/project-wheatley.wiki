@@ -53,4 +53,4 @@ And that will churn for a bit and chew up some CPU until, when finished, you'll 
  > Saving output to tts_output.wav
 ```
 
-Our result was interesting, not overwhelmingly impressive, but as a first step, it's
+Our result was interesting, not overwhelmingly impressive, but as a first step, it's got the makings of something that can eventually be great.
